@@ -18,4 +18,5 @@ Add an array of sizes to the data and use v-for to display them in a list.
 Create a new button and method to decrement the value of cart.
 ![5-event-handling](https://user-images.githubusercontent.com/7553347/84034589-e0a50880-a9dd-11ea-9822-f5b35d2a5898.PNG)
 
-
+## 6. Class & Style Binding
+When inStock is false, bind a class to the “Out of Stock” p tag that adds text-decoration: line-through to that element.
