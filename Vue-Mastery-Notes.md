@@ -3,6 +3,7 @@ Add a description key to our existing data object with the value “A pair of wa
 ![1-the-vue-instance](https://user-images.githubusercontent.com/7553347/84029649-16de8a00-a9d6-11ea-8c12-6f7f68c2f9f3.PNG)
 
 ## 2. Attribute Binding
-Add a link to your data object, and use v-bind to sync it up with an anchor tag in your HTML. Hint: you’ll be binding to the href attribute.
+Add a link to your data object, and use v-bind to sync it up with an anchor tag in your HTML. Hint: you’ll be binding to the href attribute. NOTE: Because it’s so common, there’s a shorthand for v-bind, and it’s just a colon :
+![2-attribute-binding](https://user-images.githubusercontent.com/7553347/84030484-7a1cec00-a9d7-11ea-90a3-1af50dff5d0b.PNG)
 
 
