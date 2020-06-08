@@ -15,5 +15,6 @@ Add an array of sizes to the data and use v-for to display them in a list.
 ![4-list-rendering](https://user-images.githubusercontent.com/7553347/84033006-902cab80-a9db-11ea-9d3c-a91502fb21eb.PNG)
 
 ## 5. Event Handling
-Add an array of sizes to the data and use v-for to display them in a list.
+Create a new button and method to decrement the value of cart.
+
 
