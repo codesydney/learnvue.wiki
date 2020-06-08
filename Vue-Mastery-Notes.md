@@ -6,6 +6,6 @@ Add a description key to our existing data object with the value “A pair of wa
 Add a link to your data object, and use v-bind to sync it up with an anchor tag in your HTML. Hint: you’ll be binding to the href attribute. NOTE: Because it’s so common, there’s a shorthand for v-bind, and it’s just a colon :
 ![2-attribute-binding](https://user-images.githubusercontent.com/7553347/84030484-7a1cec00-a9d7-11ea-90a3-1af50dff5d0b.PNG)
 
-## 2. Conditional Rendering
+## 3. Conditional Rendering
 Add an onSale property to the product’s data that is used to conditionally render a span that says “On Sale!”
 
