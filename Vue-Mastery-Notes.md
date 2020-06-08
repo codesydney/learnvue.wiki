@@ -15,7 +15,7 @@ Add an array of sizes to the data and use v-for to display them in a list.
 ![4-list-rendering](https://user-images.githubusercontent.com/7553347/84033006-902cab80-a9db-11ea-9d3c-a91502fb21eb.PNG)
 
 ## 5. Event Handling
-Create a new button and method to decrement the value of cart.
+Create a new button and method to decrement the value of cart.NOTE: Because it’s so common, there’s a shorthand for v-on, and it’s just an @ sign
 ![5-event-handling](https://user-images.githubusercontent.com/7553347/84034589-e0a50880-a9dd-11ea-9822-f5b35d2a5898.PNG)
 
 ## 6. Class & Style Binding
