@@ -10,3 +10,4 @@ Add a link to your data object, and use v-bind to sync it up with an anchor tag 
 Add an onSale property to the product’s data that is used to conditionally render a span that says “On Sale!”
 ![3-conditional-rendering](https://user-images.githubusercontent.com/7553347/84031479-172c5480-a9d9-11ea-878c-9f1f43f6e90b.PNG)
 
+## 4. List Rendering
