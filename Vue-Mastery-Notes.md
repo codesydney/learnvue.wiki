@@ -12,4 +12,3 @@ Add an onSale property to the product’s data that is used to conditionally ren
 
 ## 4. List Rendering
 Add an array of sizes to the data and use v-for to display them in a list.
-![4-list-rendering](https://user-images.githubusercontent.com/7553347/84032056-15af5c00-a9da-11ea-84e6-315aa55254d0.PNG)
