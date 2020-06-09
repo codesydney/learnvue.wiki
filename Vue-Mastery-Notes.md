@@ -30,4 +30,5 @@ Add a new boolean data property onSale and create a computed property that takes
 
 ## 8. Components
 Create a new component for product-details with a prop of details.
+![8-components](https://user-images.githubusercontent.com/7553347/84143626-3dfe8f80-aa9a-11ea-8ffb-723109a62b99.PNG)
 
