@@ -24,3 +24,5 @@ When inStock is false, bind a class to the “Out of Stock” p tag that adds te
 
 ## 7. Computed Properties
 Add a new boolean data property onSale and create a computed property that takes brand, product and onSale and prints out a string whenever onSale is true.
+![7-computed-properties](https://user-images.githubusercontent.com/7553347/84139146-b3666200-aa92-11ea-8610-4b06553c2934.PNG)
+
