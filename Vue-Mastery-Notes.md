@@ -21,3 +21,6 @@ Create a new button and method to decrement the value of cart.NOTE: Because it�
 ## 6. Class & Style Binding
 When inStock is false, bind a class to the “Out of Stock” p tag that adds text-decoration: line-through to that element.
 ![6-class-and-stylebinding](https://user-images.githubusercontent.com/7553347/84135907-e22e0980-aa8d-11ea-9866-98b3fdf6a5e6.PNG)
+
+## 7. Computed Properties
+Add a new boolean data property onSale and create a computed property that takes brand, product and onSale and prints out a string whenever onSale is true.
