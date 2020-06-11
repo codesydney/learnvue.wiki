@@ -107,3 +107,4 @@ Add a button that removes the product from the cart array by emitting an event w
 * We can use Vue to do fairly simple custom form validation
 ### Challenge
 Add a question to the form: “Would you recommend this product”. Then take in that response from the user via radio buttons of “yes” or “no” and add it to the productReview object, with form validation.
+![10-forms](https://user-images.githubusercontent.com/7553347/84374013-bbeca300-ac20-11ea-9b23-9039819d519b.PNG)
