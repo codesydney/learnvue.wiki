@@ -96,3 +96,4 @@ Create a new component for product-details with a prop of details.
 * A component can $emit data along with the announcement that an event has occurred
 * A parent can use data emitted from its child
 ### Challenge
+Add a button that removes the product from the cart array by emitting an event with the id of the product to be removed.
