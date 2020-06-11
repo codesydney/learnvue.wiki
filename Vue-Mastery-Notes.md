@@ -98,3 +98,12 @@ Create a new component for product-details with a prop of details.
 ### Challenge
 Add a button that removes the product from the cart array by emitting an event with the id of the product to be removed.
 ![9-communicating-events](https://user-images.githubusercontent.com/7553347/84368529-01a56d80-ac19-11ea-8a11-844d7f675e54.PNG)
+
+## 10. Forms
+### What have we learned?
+* We can use the v-model directive to create two-way binding on form elements
+* We can use the .number modifier to tell Vue to cast that value as a number, but there is a bug with it
+* We can use the .prevent event modifier to stop the page from reloading when the form is submitted
+* We can use Vue to do fairly simple custom form validation
+### Challenge
+Add a question to the form: “Would you recommend this product”. Then take in that response from the user via radio buttons of “yes” or “no” and add it to the productReview object, with form validation.
