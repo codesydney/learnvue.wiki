@@ -89,3 +89,10 @@ Add a new boolean data property onSale and create a computed property that takes
 Create a new component for product-details with a prop of details.
 ![8-components](https://user-images.githubusercontent.com/7553347/84143626-3dfe8f80-aa9a-11ea-8ffb-723109a62b99.PNG)
 
+## 9. Communicating Events
+### What have we learned?
+* A component can let its parent know that an event has happened with $emit
+* A component can use an event handler with the v-on directive ( @ for short) to listen for an event emission, which can trigger a method on the parent
+* A component can $emit data along with the announcement that an event has occurred
+* A parent can use data emitted from its child
+### Challenge
