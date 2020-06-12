@@ -114,3 +114,5 @@ Add a question to the form: “Would you recommend this product”. Then take in
 * Using an event bus is a common solution and you may see it in others’ Vue code, but please be aware this isn’t the best solution for communicating amongst components within your app.
 * As your app grows, you’ll want to implement Vue’s own state management solution: Vuex. This is a state-management pattern and library. You’ll also learn all about Vuex in our Mastering Vuex course, where we’ll teach you how to build a production-level apps that can scale, from setting up your project using the Vue CLI all the way to deployment.
 ### Challenge
+Create tabs for “Shipping” and “Details” that display the shipping cost and product details, respectively.
+![11-tabs](https://user-images.githubusercontent.com/7553347/84540531-eaf63800-ad38-11ea-9862-54a414958d90.PNG)
