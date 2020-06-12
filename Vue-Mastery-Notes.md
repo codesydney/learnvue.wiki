@@ -108,3 +108,9 @@ Add a button that removes the product from the cart array by emitting an event w
 ### Challenge
 Add a question to the form: “Would you recommend this product”. Then take in that response from the user via radio buttons of “yes” or “no” and add it to the productReview object, with form validation.
 ![10-forms](https://user-images.githubusercontent.com/7553347/84374013-bbeca300-ac20-11ea-9b23-9039819d519b.PNG)
+
+## 11. Tabs
+### What have we learned?
+* Using an event bus is a common solution and you may see it in others’ Vue code, but please be aware this isn’t the best solution for communicating amongst components within your app.
+* As your app grows, you’ll want to implement Vue’s own state management solution: Vuex. This is a state-management pattern and library. You’ll also learn all about Vuex in our Mastering Vuex course, where we’ll teach you how to build a production-level apps that can scale, from setting up your project using the Vue CLI all the way to deployment.
+### Challenge
