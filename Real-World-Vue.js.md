@@ -31,3 +31,10 @@
 
 ## 4. Vue Router Basics
 ### Notes
+* SSR (Serve- Side Routing) / CSR (Client-Side Routing)
+* Vue Router is best used in SPA
+* Views folders contain ‘components’
+* If using Vue Router, it is best practice to put components in /src/views/ and  Modular/reusable components in /src/components/.
+* Benefit of only doing changes for Routes names in one place (ie./src/router/index.js)
+* Talked about Redirect path but using Alias is better
+
