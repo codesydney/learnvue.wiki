@@ -21,6 +21,13 @@
 * 'Bracket Pair Colorizer' is installed as suggested by Kevin
 * 'FiraCode' fonts installed as suggested by Qj
 * Also installed 'Night Owl' theme
+* Deprecated "vetur.completion.useScaffoldSnippets": false, and replace by <br>
+"vetur.completion.scaffoldSnippetSources": {  
+  "workspace": "",
+  "user": "",
+  "vetur": ""
+},
+
 
 ## 4. Conditional Rendering
 ### Notes
