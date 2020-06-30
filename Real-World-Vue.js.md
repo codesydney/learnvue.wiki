@@ -10,7 +10,7 @@
 * 1st time as well on Yarn vs NPM 
 * I feel Vue CLI is easier to use than Vue UI but I guess Vue UI will come in handy when inspecting some areas of your codebase/plugins/extensions. 
 
-## 3. Conditional Rendering
+## 3. Optimizing your Editor
 ### Notes
 * Installed Vetur for code syntax highlighting
 * Vetur also has 'Snippets', sort of auto-complete. 'scaffold' seems deprecated and replaced by 'vue'. Interestingly scaffold prepares template, script and style in one shot unlike its replacement
@@ -29,5 +29,5 @@
 },<br/>
 
 
-## 4. Conditional Rendering
+## 4. Vue Router Basics
 ### Notes
