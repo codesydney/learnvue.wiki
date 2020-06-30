@@ -37,4 +37,4 @@
 * If using Vue Router, it is best practice to put components in /src/views/ and  Modular/reusable components in /src/components/.
 * Benefit of only doing changes for Routes names in one place (ie./src/router/index.js)
 * Talked about Redirect path but using Alias is better
-
+![Capture](https://user-images.githubusercontent.com/7553347/86128133-522b2f00-bb24-11ea-88ef-f9c24fc2fb4c.PNG)
