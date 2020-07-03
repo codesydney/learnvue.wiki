@@ -42,5 +42,5 @@
 
 ## 5. Dynamic Routing & History Mode 
 ### Notes
-*Using props: true sends $route.params into our components as props
-*mode: 'history' in production, it appears extra configuration is required always server index.html and as such, HTTP 404 except may need to be manually handled
+* Using props: true sends $route.params into our components as props
+* mode: 'history' in production, it appears extra configuration is required always server index.html and as such, HTTP 404 except may need to be manually handled
