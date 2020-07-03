@@ -38,3 +38,9 @@
 * Benefit of only doing changes for Routes names in one place (ie./src/router/index.js)
 * Talked about Redirect path but using Alias is better
 ![Capture](https://user-images.githubusercontent.com/7553347/86128133-522b2f00-bb24-11ea-88ef-f9c24fc2fb4c.PNG)
+
+
+## 5. Dynamic Routing & History Mode 
+### Notes
+*Using props: true sends $route.params into our components as props
+*mode: 'history' in production, it appears extra configuration is required always server index.html and as such, HTTP 404 except may need to be manually handled
