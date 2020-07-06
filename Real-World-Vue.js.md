@@ -45,3 +45,11 @@
 * Using props: true sends $route.params into our components as props
 * mode: 'history' in production, it appears extra configuration is required always server index.html and as such, HTTP 404 except may need to be manually handled
 ![image](https://user-images.githubusercontent.com/7553347/86499791-65622700-bdd0-11ea-87db-54f2a7d52ee3.png)
+
+
+## 6. Single File Vue Components
+### Notes
+* Anatomy of a single file component (Template/Script/Style)
+* Nested Components (Locally registering another component as a child component)
+* Discussed Global and Scoped Styles
+![26](https://user-images.githubusercontent.com/7553347/86587544-277e2200-bfcd-11ea-9242-632869827974.png)
