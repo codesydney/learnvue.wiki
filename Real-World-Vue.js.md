@@ -52,5 +52,5 @@
 * Anatomy of a single file component (Template/Script/Style)
 * Nested Components (Locally registering another component as a child component)
 * Discussed Global and Scoped Styles <br/>
-Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Organization](https://medium.com/swlh/best-practices-for-writing-vue-apps-component-naming-and-organization-6c1593a251a0)
+_Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Organization](https://medium.com/swlh/best-practices-for-writing-vue-apps-component-naming-and-organization-6c1593a251a0)_
 ![26](https://user-images.githubusercontent.com/7553347/86587544-277e2200-bfcd-11ea-9242-632869827974.png)
