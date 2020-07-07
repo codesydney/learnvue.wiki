@@ -60,3 +60,4 @@ _Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Or
 ### Notes
 * Why and When to use Global Components
 * Automatic Global Registration of Base Components
+![Capture](https://user-images.githubusercontent.com/7553347/86783887-34ba1000-c0a4-11ea-92e4-253647bd0d88.PNG)
