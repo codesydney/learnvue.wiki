@@ -73,3 +73,7 @@ _Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Or
 
 ## 9. API Calls with Axios
 ### Notes
+* Axios calls are run asynchronously (ie. does not wait for API response). Sort of send-and-forget. I wonder if the response gets delayed or encountered exception along the way. 
+* I like how Creating an API test stub using json-server. Pretty handy.
+* API calls are made at 'Created' instance life cycle hook of the component life cycle. I have yet to read more on this one.
+* EventService.js centralised all API calls
