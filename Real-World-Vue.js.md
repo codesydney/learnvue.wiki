@@ -77,3 +77,4 @@ _Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Or
 * I like how Creating an API test stub using json-server. Pretty handy.
 * API calls are made at 'Created' instance life cycle hook of the component life cycle. I have yet to read more on this one.
 * EventService.js centralised all API calls
+![image](https://user-images.githubusercontent.com/7553347/87211410-b3d96d80-c35c-11ea-919b-260787f241f2.png)
