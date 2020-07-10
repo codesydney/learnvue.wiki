@@ -61,3 +61,15 @@ _Shared by Kevin: [Best Practices for Writing Vue Apps - Component Naming and Or
 * Why and When to use Global Components
 * Automatic Global Registration of Base Components
 ![Capture](https://user-images.githubusercontent.com/7553347/86783887-34ba1000-c0a4-11ea-92e4-253647bd0d88.PNG)
+
+
+## 8. Slots
+### Notes
+* Slots appear to fall under DRY (Don't Repeat Yourself) principle
+* Using slots for dynamic template code
+* Setting default slot content 
+* Using multiple named slots
+![image](https://user-images.githubusercontent.com/7553347/87148942-af786a80-c2f2-11ea-976a-6bd56ebe4da2.png)
+
+## 9. API Calls with Axios
+### Notes
